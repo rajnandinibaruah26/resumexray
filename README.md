@@ -2,7 +2,8 @@
 
 A hybrid deterministic + LangGraph AI resume analyzer that inspects how ATS parsers read PDF/DOCX resumes, redacts PII before LLM calls, matches skills against a job description, and generates evidence-locked [X%] bullet rewrites.
 
-- **Live Demo:** https://your-vercel-url.vercel.app
+- **Live Demo:** https://resumexray-psi.vercel.app
+- **Backend API:** https://resumexray-fhq2.onrender.com/docs
 - **Stack:** FastAPI, LangGraph, Gemini API, PyMuPDF, React, TypeScript, Tailwind CSS
 
 ## Local Setup
