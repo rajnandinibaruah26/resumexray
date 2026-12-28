@@ -10,6 +10,5 @@ A hybrid deterministic + LangGraph AI resume analyzer that inspects how ATS pars
 1. Backend: cd backend && pip install -r requirements.txt && uvicorn app.main:app --reload
 2. Frontend: cd frontend && npm install && npm run dev
 
-**Live Demo:** https://resumexray-psi.vercel.app
 
 > **Note:** The backend runs on Render's free tier and spins down after inactivity. The very first analysis may take ~50 seconds while the server wakes up—subsequent requests respond immediately.
